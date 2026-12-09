@@ -41,3 +41,8 @@ avant de remettre le dossier en ligne, sinon les téléphones gardent l'ancienne
 
 IMPORTANT
 Les classes sont enregistrées dans chaque téléphone. Exportez régulièrement le fichier Excel.
+
+POUR PWABUILDER
+PWABuilder n'accepte pas ce dossier ZIP : il analyse une ADRESSE WEB (https://...).
+Il faut donc d'abord mettre le dossier en ligne (étape 1), puis coller l'adresse sur pwabuilder.com.
+Le site doit être en https (GitHub Pages et Netlify le sont).
